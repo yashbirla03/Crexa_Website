@@ -1,0 +1,239 @@
+/* -------------------------------------------------------------
+   CREXA - Custom Blog Stylesheet (Single Card Layout)
+   ------------------------------------------------------------- */
+
+/* Adjust main content spacing to clear floating header */
+.blog-main-content {
+    padding-top: 140px;
+    padding-bottom: 100px;
+    min-height: 80vh;
+}
+
+/* Tabs Navigation Menu */
+.blog-tabs-nav {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    align-items: center;
+}
+
+.blog-tab {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding: 8px 18px;
+    border-radius: 100px;
+    transition: var(--transition-fast);
+    border: 1px solid transparent;
+}
+
+.blog-tab:hover {
+    color: var(--text-primary);
+}
+
+.blog-tab.active {
+    background-color: #0e3e3e; /* Mockup Dark Forest Green */
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(14, 62, 62, 0.15);
+}
+
+/* Page Title styling */
+.blog-page-title {
+    font-size: clamp(2.25rem, 5vw, 3rem);
+    font-weight: 800;
+    color: var(--text-pure-white);
+    margin-bottom: 40px;
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+}
+
+/* Centered Single Card Container */
+.single-card-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 32px;
+}
+
+.blog-card-link-wrapper {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+    max-width: 480px;
+}
+
+/* Blog Grid Card styled for Single Card */
+.blog-grid-card {
+    background: #ffffff;
+    border: 1px solid var(--border-glass);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.02);
+    transition: var(--transition-smooth);
+    width: 100%;
+    max-width: 480px; /* vertical card proportion matching the Third Image */
+    height: auto;
+}
+
+.blog-grid-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Card Body */
+.card-content-body {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-main-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--text-pure-white);
+    margin: 20px 0 12px 0;
+    font-family: var(--font-display);
+    letter-spacing: -0.018em;
+}
+
+.card-excerpt-text {
+    font-size: 0.925rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Card Split Header (Image Left, Title Text Right) */
+.card-split-header {
+    display: flex;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+    height: 140px;
+}
+
+.split-header-left {
+    width: 42%;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 0 0 16px 0;
+}
+
+.split-header-graphic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: var(--transition-smooth);
+}
+
+.blog-grid-card:hover .split-header-graphic {
+    transform: scale(1.02);
+}
+
+.split-header-right {
+    width: 58%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.split-header-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--text-primary);
+    margin: 0;
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    /* Limit display text */
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Author block inside cards */
+.author-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.author-avatar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar-circle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #d4d4d8;
+    color: #71717a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.author-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.author-name {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.meta-date {
+    color: var(--text-muted);
+}
+
+.meta-dot {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+}
+
+.meta-readtime {
+    color: var(--text-muted);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    .blog-main-content {
+        padding-top: 110px;
+    }
+    
+    .blog-grid-card {
+        max-width: 100%;
+    }
+    
+    .card-content-body {
+        padding: 24px;
+    }
+    
+    .card-split-header {
+        height: 120px;
+    }
+    
+    .split-header-right {
+        padding: 14px;
+    }
+    
+    .split-header-title {
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry Analysis | Crexa Blog</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Analysis and insights on trends, challenges, and opportunities across UK small businesses, hospitality, and service industries.">
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom and Base stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="blog-post.css">
+    <style>
+        /* Custom styles for the category coming-soon section */
+        .category-header {
+            margin-bottom: 24px;
+        }
+        
+        .category-title {
+            font-size: clamp(2rem, 4.5vw, 2.75rem);
+            line-height: 1.2;
+            font-weight: 800;
+            color: #000000;
+            margin-top: 16px;
+            font-family: var(--font-display);
+            letter-spacing: -0.025em;
+        }
+        
+        .category-description {
+            font-family: var(--font-sans);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: #2c2c2c;
+            margin-bottom: 48px;
+        }
+        
+        .coming-soon-box {
+            text-align: center;
+            padding: 64px 0 32px 0;
+            border-top: 1px solid #f3f4f6;
+        }
+        
+        .coming-soon-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+            font-weight: 800;
+            color: #000000;
+            margin-bottom: 12px;
+            letter-spacing: -0.02em;
+        }
+        
+        .coming-soon-subtitle {
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Background Glow Elements -->
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+    <div class="glow-blob glow-blob-3"></div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="nav-logo">
+                <a href="index.html#home">
+                    <svg class="logo-svg" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logo-top-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#e4e4e7" />
+                                <stop offset="100%" stop-color="#52525b" />
+                            </linearGradient>
+                            <linearGradient id="logo-bottom-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#09090b" />
+                                <stop offset="100%" stop-color="#27272a" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 14 3 L 3 12 L 8 12 L 19 3 Z" fill="url(#logo-top-header)" />
+                        <path d="M 8 12 L 3 12 L 14 21 L 19 21 Z" fill="url(#logo-bottom-header)" />
+                    </svg>
+                    CREXA
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="blog.html" class="nav-link">All Posts</a></li>
+                <li><a href="industry-analysis.html" class="nav-link active">Industry Analysis</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="blog-main-content">
+        <div class="container">
+            
+            <!-- Tab Navigation Menu inside page body -->
+            <div class="blog-tabs-nav">
+                <a href="blog.html" class="blog-tab">All Posts</a>
+                <a href="industry-analysis.html" class="blog-tab active">Industry Analysis</a>
+            </div>
+
+            <!-- Page Detail Container -->
+            <div class="blog-post-detail-container">
+                
+                <!-- Featured Image -->
+                <div class="post-detail-media">
+                    <img src="tablet-meeting.png" alt="Industry Analysis - Crexa Blog" class="post-detail-img">
+                </div>
+
+                <header class="category-header">
+                    <h1 class="category-title">Industry Analysis</h1>
+                </header>
+
+                <p class="category-description">
+                    Analysis and insights on trends, challenges, and opportunities across UK small businesses, hospitality, and service industries. This section focuses on identifying key problems affecting business performance and breaking down practical, structured ways to address them. Content is based on real-world observations and operational understanding rather than generic theory.
+                </p>
+
+                <!-- Posts Coming Soon Box -->
+                <div class="coming-soon-box">
+                    <h2 class="coming-soon-title">Posts Coming Soon</h2>
+                    <p class="coming-soon-subtitle">Explore other categories in this blog or check back later.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Premium Footer matching Homepage -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html#home" class="footer-logo">
+                        <svg class="logo-svg" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logo-top-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#ffffff" />
+                                    <stop offset="100%" stop-color="#a1a1aa" />
+                                </linearGradient>
+                                <linearGradient id="logo-bottom-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#52525b" />
+                                    <stop offset="100%" stop-color="#e4e4e7" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M 14 3 L 3 12 L 8 12 L 19 3 Z" fill="url(#logo-top-footer)" />
+                            <path d="M 8 12 L 3 12 L 14 21 L 19 21 Z" fill="url(#logo-bottom-footer)" />
+                        </svg>
+                        CREXA
+                    </a>
+                </div>
+                <div class="footer-links-group">
+                    <div class="footer-links-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="index.html#impact">Our Impact</a></li>
+                            <li><a href="index.html#careers">Careers</a></li>
+                            <li><a href="index.html#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="index.html#services">Management</a></li>
+                            <li><a href="index.html#services">Growth Marketing</a></li>
+                            <li><a href="index.html#services">IT & Cloud Systems</a></li>
+                            <li><a href="index.html#services">Risk Advisory</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Crexa. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

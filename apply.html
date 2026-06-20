@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crexa Careers | Apply Now</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Apply to join Crexa. Submit your application for our open business development and growth manager roles.">
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="apply.css">
+</head>
+<body>
+
+    <!-- Simplified Header/Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <svg class="logo-svg" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logo-top-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#e4e4e7" />
+                                <stop offset="100%" stop-color="#52525b" />
+                            </linearGradient>
+                            <linearGradient id="logo-bottom-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#09090b" />
+                                <stop offset="100%" stop-color="#27272a" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Top Half -->
+                        <path d="M 14 3 L 3 12 L 8 12 L 19 3 Z" fill="url(#logo-top-header)" />
+                        <!-- Bottom Half -->
+                        <path d="M 8 12 L 3 12 L 14 21 L 19 21 Z" fill="url(#logo-bottom-header)" />
+                    </svg>
+                    CREXA
+                </a>
+            </div>
+            <div class="nav-back">
+                <a href="index.html#careers" class="back-link">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    Back to Careers
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="apply-main">
+        <div class="apply-container">
+            <!-- Header Title -->
+            <div class="apply-header">
+                <h1>Join our team!</h1>
+                <p class="subtitle">Complete the form below to submit your application and take the next step in your career.</p>
+            </div>
+
+            <!-- Progress Tracker -->
+            <div class="progress-container">
+                <div class="progress-line-bg">
+                    <div class="progress-line-active" id="progress-line"></div>
+                </div>
+                <div class="step-indicator active" data-step="1">
+                    <div class="step-circle">1</div>
+                    <div class="step-label-group">
+                        <span class="step-label-title">Personal Information</span>
+                        <span class="step-label-desc">Tell us who you are</span>
+                    </div>
+                </div>
+                <div class="step-indicator" data-step="2">
+                    <div class="step-circle">2</div>
+                    <div class="step-label-group">
+                        <span class="step-label-title">Professional Details</span>
+                        <span class="step-label-desc">Your experience & role</span>
+                    </div>
+                </div>
+                <div class="step-indicator" data-step="3">
+                    <div class="step-circle">3</div>
+                    <div class="step-label-group">
+                        <span class="step-label-title">Documents & Submission</span>
+                        <span class="step-label-desc">Upload and submit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Application Form -->
+            <form id="applyForm" class="apply-form-card" novalidate>
+                <!-- STEP 1: Personal Information -->
+                <div class="form-step active" id="step-1">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <!-- User outline icon -->
+                            <svg class="step-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <div class="step-title-block">
+                            <h2>Personal Information</h2>
+                            <p>Please enter your contact details to start your application.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name <span class="required">*</span></label>
+                            <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            <div class="error-msg" id="firstName-error">Please enter your first name</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name <span class="required">*</span></label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            <div class="error-msg" id="lastName-error">Please enter your last name</div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                            <div class="error-msg" id="email-error">Please enter a valid email address</div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <div class="phone-input-wrapper">
+                                <div class="country-selector" id="countrySelector">
+                                    <div class="selected-flag" id="selectedFlag">
+                                        <!-- UK flag default -->
+                                        <svg class="flag-svg" viewBox="0 0 60 30" width="20" height="12">
+                                            <clipPath id="uk-clip">
+                                                <rect width="60" height="30" rx="2" />
+                                            </clipPath>
+                                            <g clip-path="url(#uk-clip)">
+                                                <rect width="60" height="30" fill="#012169"/>
+                                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" stroke-width="4"/>
+                                                <path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/>
+                                                <path d="M30,0 V30 M0,15 H60" stroke="#c8102e" stroke-width="6"/>
+                                            </g>
+                                        </svg>
+                                        <span class="country-code">+44</span>
+                                        <svg class="chevron-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="6 9 12 15 18 9"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="country-dropdown" id="countryDropdown">
+                                        <div class="country-option active" data-code="+44" data-country="UK">
+                                            <svg class="flag-svg" viewBox="0 0 60 30" width="20" height="12">
+                                                <rect width="60" height="30" fill="#012169"/>
+                                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" stroke-width="4"/>
+                                                <path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/>
+                                                <path d="M30,0 V30 M0,15 H60" stroke="#c8102e" stroke-width="6"/>
+                                            </svg>
+                                            <span>United Kingdom (+44)</span>
+                                        </div>
+                                        <div class="country-option" data-code="+1" data-country="US">
+                                            <svg class="flag-svg" viewBox="0 0 74 39" width="20" height="12">
+                                                <rect width="74" height="39" fill="#b22234"/>
+                                                <path d="M0,3 H74 M0,9 H74 M0,15 H74 M0,21 H74 M0,27 H74 M0,33 H74" stroke="#fff" stroke-width="3"/>
+                                                <rect width="30" height="21" fill="#3c3b6e"/>
+                                                <circle cx="5" cy="5" r="0.8" fill="#fff"/>
+                                                <circle cx="15" cy="5" r="0.8" fill="#fff"/>
+                                                <circle cx="25" cy="5" r="0.8" fill="#fff"/>
+                                                <circle cx="10" cy="10" r="0.8" fill="#fff"/>
+                                                <circle cx="20" cy="10" r="0.8" fill="#fff"/>
+                                                <circle cx="5" cy="15" r="0.8" fill="#fff"/>
+                                                <circle cx="15" cy="15" r="0.8" fill="#fff"/>
+                                                <circle cx="25" cy="15" r="0.8" fill="#fff"/>
+                                            </svg>
+                                            <span>United States (+1)</span>
+                                        </div>
+                                        <div class="country-option" data-code="+91" data-country="IN">
+                                            <svg class="flag-svg" viewBox="0 0 30 20" width="20" height="12">
+                                                <rect width="30" height="6.6" fill="#FF9933"/>
+                                                <rect y="6.6" width="30" height="6.8" fill="#FFFFFF"/>
+                                                <rect y="13.4" width="30" height="6.6" fill="#138808"/>
+                                                <circle cx="15" cy="10" r="1.5" fill="#000080"/>
+                                            </svg>
+                                            <span>India (+91)</span>
+                                        </div>
+                                        <div class="country-option" data-code="+1" data-country="CA">
+                                            <svg class="flag-svg" viewBox="0 0 20 10" width="20" height="12">
+                                                <rect width="5" height="10" fill="#FF0000"/>
+                                                <rect x="5" width="10" height="10" fill="#FFFFFF"/>
+                                                <rect x="15" width="5" height="10" fill="#FF0000"/>
+                                                <polygon points="10,2 11,4 13,3 12,5 14,7 11,7 10,9 9,7 6,7 8,5 7,3 9,4" fill="#FF0000"/>
+                                            </svg>
+                                            <span>Canada (+1)</span>
+                                        </div>
+                                        <div class="country-option" data-code="+61" data-country="AU">
+                                            <svg class="flag-svg" viewBox="0 0 60 30" width="20" height="12">
+                                                <rect width="60" height="30" fill="#012169"/>
+                                                <g transform="scale(0.5)">
+                                                    <rect width="60" height="30" fill="#012169"/>
+                                                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#c8102e" stroke-width="4"/>
+                                                    <path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/>
+                                                    <path d="M30,0 V30 M0,15 H60" stroke="#c8102e" stroke-width="6"/>
+                                                </g>
+                                                <circle cx="45" cy="7.5" r="1.2" fill="#fff"/>
+                                                <circle cx="37.5" cy="15" r="1.2" fill="#fff"/>
+                                                <circle cx="45" cy="22.5" r="1.2" fill="#fff"/>
+                                                <circle cx="52.5" cy="15" r="1.2" fill="#fff"/>
+                                                <circle cx="15" cy="22.5" r="2.2" fill="#fff"/>
+                                            </svg>
+                                            <span>Australia (+61)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="tel" id="phone" name="phone" placeholder="7123 456789" required>
+                                <input type="hidden" id="phonePrefix" name="phonePrefix" value="+44">
+                            </div>
+                            <div class="error-msg" id="phone-error">Please enter a valid phone number</div>
+                        </div>
+                    </div>
+
+                    <div class="step-footer">
+                        <button type="button" class="btn btn-next" id="next-btn-1">
+                            Next
+                            <svg class="arrow-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 2: Professional Details -->
+                <div class="form-step" id="step-2">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <!-- Briefcase outline icon -->
+                            <svg class="step-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <div class="step-title-block">
+                            <h2>Professional Details</h2>
+                            <p>Please enter your professional background.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid step-2-grid">
+                        <div class="form-group col-span-3">
+                            <label for="currentPosition">Current Position <span class="required">*</span></label>
+                            <input type="text" id="currentPosition" name="currentPosition" placeholder="Enter your current position" required>
+                            <div class="error-msg" id="currentPosition-error">Please enter your current position</div>
+                        </div>
+                        <div class="form-group col-span-3">
+                            <label for="currentCtc">Current CTC <span class="required">*</span> <span class="label-note">(in INR/GBP)</span></label>
+                            <input type="text" id="currentCtc" name="currentCtc" placeholder="Enter your current CTC" required>
+                            <div class="error-msg" id="currentCtc-error">Please enter your current CTC</div>
+                        </div>
+                        <div class="form-group col-span-2">
+                            <label for="expectedCtc">Expected CTC <span class="required">*</span></label>
+                            <input type="text" id="expectedCtc" name="expectedCtc" placeholder="Enter your expected CTC" required>
+                            <div class="error-msg" id="expectedCtc-error">Please enter your expected CTC</div>
+                        </div>
+                        <div class="form-group col-span-2">
+                            <label for="position">Applying For <span class="required">*</span></label>
+                            <select id="position" name="position" required>
+                                <option value="" disabled selected>Select position</option>
+                                <option value="dev-executive">Business Development & Growth Executive</option>
+                                <option value="sales-manager">Junior Business Development Manager</option>
+                            </select>
+                            <div class="error-msg" id="position-error">Please select a position</div>
+                        </div>
+                        <div class="form-group col-span-2">
+                            <label for="availableToJoin">Available to Join <span class="required">*</span></label>
+                            <div class="date-input-wrapper">
+                                <svg class="calendar-icon-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <input type="date" id="availableToJoin" name="availableToJoin" required>
+                            </div>
+                            <div class="error-msg" id="availableToJoin-error">Please select when you are available to join</div>
+                        </div>
+                    </div>
+
+                    <div class="step-footer split-buttons">
+                        <button type="button" class="btn btn-back" id="back-btn-1">
+                            <svg class="arrow-icon left" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="19" y1="12" x2="5" y2="12"></line>
+                                <polyline points="12 19 5 12 12 5"></polyline>
+                            </svg>
+                            Back
+                        </button>
+                        <button type="button" class="btn btn-next" id="next-btn-2">
+                            Next
+                            <svg class="btn-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Documents & Submission -->
+                <div class="form-step" id="step-3">
+                    <div class="step-header">
+                        <div class="step-icon-wrapper">
+                            <!-- Folder + Pencil SVG icon -->
+                            <svg class="step-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                                <path d="M12 11l3 3L9 20H6v-3z"></path>
+                            </svg>
+                        </div>
+                        <div class="step-title-block">
+                            <h2>Documents & Submission</h2>
+                            <p>Please upload and provide the required information.</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="linkedin">LinkedIn URL <span class="required">*</span></label>
+                            <input type="url" id="linkedin" name="linkedin" placeholder="https://www.linkedin.com/in/username" required>
+                            <div class="error-msg" id="linkedin-error">Please enter a valid LinkedIn profile URL</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>CV Upload <span class="required">*</span></label>
+                            <div class="file-upload-box-horizontal" id="cvDropzone">
+                                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                                <button type="button" class="btn-choose-file">Choose File</button>
+                                <div class="upload-labels">
+                                    <span class="upload-title">Drag & drop or click to upload</span>
+                                    <span class="upload-subtitle">(PDF, DOCX, up to 10MB)</span>
+                                </div>
+                                <div class="file-info-horizontal" id="cvFileInfo">
+                                    <span class="file-name-horizontal" id="cvFileName">resume.pdf</span>
+                                    <button type="button" class="remove-file-horizontal" id="cvRemoveFileBtn">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="error-msg" id="resume-error">Please upload your CV</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Signature <span class="required">*</span></label>
+                            <div class="file-upload-box-horizontal" id="sigDropzone">
+                                <input type="file" id="sigFile" name="sigFile" accept="image/*,.pdf,.doc,.docx">
+                                <button type="button" class="btn-choose-file">
+                                    <svg class="upload-arrow-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; vertical-align: middle;">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="17 8 12 3 7 8"></polyline>
+                                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                                    </svg>Choose File</button>
+                                <div class="upload-labels">
+                                    <span class="upload-title">Drag & drop or click to upload</span>
+                                    <span class="upload-subtitle">(PDF, DOCX, up to 10MB)</span>
+                                </div>
+                                <div class="file-info-horizontal" id="sigFileInfo">
+                                    <span class="file-name-horizontal" id="sigFileName">signature.png</span>
+                                    <button type="button" class="remove-file-horizontal" id="sigRemoveFileBtn">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="error-msg" id="sigFile-error">Please upload a signature file or draw below</div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="sig-header-container">
+                                <button type="button" class="clear-sig-link" id="clearSigBtn">Clear Signature</button>
+                            </div>
+                            <div class="signature-pad-wrapper">
+                                <canvas id="signatureCanvas" class="signature-pad" width="280" height="74"></canvas>
+                                <div class="signature-placeholder" id="sigPlaceholder">Sign here</div>
+                                <input type="hidden" id="signatureData" name="signatureData">
+                            </div>
+                            <div class="error-msg" id="signatureCanvas-error">Please draw your signature here</div>
+                        </div>
+                    </div>
+
+                    <div class="step-footer split-buttons">
+                        <button type="button" class="btn btn-back" id="back-btn-2">
+                            <svg class="arrow-icon left" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="19" y1="12" x2="5" y2="12"></line>
+                                <polyline points="12 19 5 12 12 5"></polyline>
+                            </svg>
+                            Back
+                        </button>
+                        <button type="submit" class="btn btn-submit" id="submit-btn">
+                            Submit
+                            <!-- Spinner icon hidden by default -->
+                            <span class="spinner" id="submit-spinner"></span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- SUCCESS STATE SCREEN (Hidden by default) -->
+            <div class="success-screen" id="success-screen">
+                <div class="success-icon-wrapper">
+                    <!-- Animated Checkmark -->
+                    <svg class="checkmark-svg" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+                        <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                        <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                    </svg>
+                </div>
+                <h2>Application Submitted!</h2>
+                <p>Thank you for your interest in joining Crexa. Your application has been successfully received, and our recruitment team will review your details shortly. We will contact you via email if your skills match the role requirements.</p>
+                <div class="success-actions">
+                    <a href="index.html" class="btn btn-home">
+                        Back to Home
+                    </a>
+                </div>
+            </div>
+
+            <!-- Lock and Privacy Footer -->
+            <div class="secure-footer">
+                <svg class="lock-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>Your information is secure. We value your privacy and comply with GDPR standards.</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Interactive script -->
+    <script src="apply.js"></script>
+</body>
+</html>

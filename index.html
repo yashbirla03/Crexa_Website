@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crexa | Premium Strategic Business Consulting</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Crexa provides high-end management consulting, marketing strategy, IT & digital systems integration, and business review services for growing companies.">
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&family=Playball&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Background Glow Elements -->
+    <div class="glow-blob glow-blob-1"></div>
+    <div class="glow-blob glow-blob-2"></div>
+    <div class="glow-blob glow-blob-3"></div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <div class="nav-logo">
+                <a href="#home">
+                    <svg class="logo-svg" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logo-top-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#e4e4e7" />
+                                <stop offset="100%" stop-color="#52525b" />
+                            </linearGradient>
+                            <linearGradient id="logo-bottom-header" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#09090b" />
+                                <stop offset="100%" stop-color="#27272a" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Top Half -->
+                        <path d="M 14 3 L 3 12 L 8 12 L 19 3 Z" fill="url(#logo-top-header)" />
+                        <!-- Bottom Half -->
+                        <path d="M 8 12 L 3 12 L 14 21 L 19 21 Z" fill="url(#logo-bottom-header)" />
+                    </svg>
+                    CREXA
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#why-choose-us" class="nav-link">Our Benefits</a></li>
+                <li><a href="#contact" class="nav-link">Contact Us</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <div class="hero-title-line-mask"><div class="hero-title-line">Strategic Consulting,</div></div>
+                        <div class="hero-title-line-mask"><div class="hero-title-line"><span>Marketing & IT Solutions</span></div></div>
+                        <div class="hero-title-line-mask"><div class="hero-title-line">for UK Businesses</div></div>
+                    </h1>
+                    <div class="hero-tagline">
+                        CONSULTING &bull; MARKETING &bull; IT SOLUTIONS
+                    </div>
+                    <p class="hero-desc">
+                        We help growing businesses improve performance, increase revenue, and implement scalable digital systems through expert consulting and practical technology solutions.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Background Image Holder (Split Screen on Right) -->
+            <div class="hero-bg-image-holder"></div>
+
+        </section>
+
+        <!-- About Section (Refined Layout) -->
+        <section id="about" class="about-section">
+            <!-- Top Wide Banner Image -->
+            <div class="about-banner">
+                <img src="conference-table.png" alt="Crexa Strategy Room" class="about-banner-img">
+            </div>
+            
+            <!-- Bottom Split Layout -->
+            <div class="about-split">
+                <!-- Left: Tablet Meeting Image -->
+                <div class="about-split-img-col">
+                    <img src="tablet-meeting.png" alt="Crexa Consultants Reviewing Charts" class="about-split-img">
+                </div>
+                <!-- Right: Dark Info Box -->
+                <div class="about-split-info-col">
+                    <div class="about-info-card">
+                        <h2 class="about-info-title">
+                            Built for Businesses <br>
+                            That Want to Grow <br>
+                            Smarter
+                        </h2>
+                        <p class="about-info-subtitle">Practical Strategy. Measurable Results.</p>
+                        <p class="about-info-desc">
+                            At Crexa, we work closely with UK businesses to solve operational challenges, strengthen market positioning, and implement scalable systems that support sustainable growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <h2 class="services-main-title scroll-reveal">Our Services</h2>
+                
+                <div class="services-list">
+                    <!-- Row 1: Management Consulting -->
+                    <div class="service-row">
+                        <!-- Left column: Text Content -->
+                        <div class="service-text-col">
+                            <h3 class="service-headline">Management Consulting</h3>
+                            <h4 class="service-tagline">Structured Business Advisory</h4>
+                            <p class="service-desc">
+                                We provide practical management consulting services to small and medium-sized businesses across the UK. Our advisory work focuses on improving operational performance, strengthening revenue models, and supporting sustainable growth. We analyse business processes, identify inefficiencies, and develop structured action plans to improve profitability and operational clarity.
+                            </p>
+                        </div>
+                        
+                        <!-- Right column: Image -->
+                        <div class="service-img-col">
+                            <div class="service-img-wrapper">
+                                <img src="service-management.png" alt="Management Consulting Solutions" class="service-detail-img">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Marketing Strategy & Growth (Alternating: Image on Left) -->
+                    <div class="service-row alternating">
+                        <!-- Left column: Image -->
+                        <div class="service-img-col">
+                            <div class="service-img-wrapper">
+                                <img src="service-marketing.png" alt="Marketing Strategy Solutions" class="service-detail-img">
+                            </div>
+                        </div>
+                        
+                        <!-- Right column: Text Content -->
+                        <div class="service-text-col">
+                            <h3 class="service-headline">Marketing Strategy & Growth</h3>
+                            <h4 class="service-tagline">Performance-Driven Marketing Planning</h4>
+                            <p class="service-desc">
+                                We support businesses with structured marketing strategy development designed to improve brand positioning and customer acquisition. Our services include campaign planning, marketing performance reviews, customer growth strategy, and practical implementation guidance to increase measurable commercial results.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: IT & Digital Systems Implementation -->
+                    <div class="service-row">
+                        <!-- Left column: Text Content -->
+                        <div class="service-text-col">
+                            <h3 class="service-headline">IT & Digital Systems Implementation</h3>
+                            <h4 class="service-tagline">Practical Technology Integration</h4>
+                            <p class="service-desc">
+                                We assist businesses in implementing digital systems and tools that improve operational efficiency and reporting accuracy. This includes website development, CRM setup, business software integration, and process automation to streamline workflows and support data-driven decision-making.
+                            </p>
+                        </div>
+                        
+                        <!-- Right column: Image -->
+                        <div class="service-img-col">
+                            <div class="service-img-wrapper">
+                                <img src="service-it-systems.png" alt="IT & Digital Systems Solutions" class="service-detail-img">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Business Performance & Risk Review (Alternating: Image on Left) -->
+                    <div class="service-row alternating">
+                        <!-- Left column: Image -->
+                        <div class="service-img-col">
+                            <div class="service-img-wrapper">
+                                <img src="service-risk-review.png" alt="Business Performance Solutions" class="service-detail-img">
+                            </div>
+                        </div>
+                        
+                        <!-- Right column: Text Content -->
+                        <div class="service-text-col">
+                            <h3 class="service-headline">Business Performance & Risk Review</h3>
+                            <h4 class="service-tagline">Operational Risk & Efficiency Management</h4>
+                            <p class="service-desc">
+                                We provide structured assessments of operational risks, cost structures, and workflow inefficiencies to help businesses strengthen internal controls and improve overall performance. Our approach focuses on practical solutions that safeguard commercial stability while supporting long-term growth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section (Light Card Layout) -->
+        <section id="impact" class="impact-section">
+            <div class="container">
+                <h2 class="impact-main-title scroll-reveal">Our Impact</h2>
+                
+                <div class="impact-cards-container scroll-reveal">
+                    <!-- Card 1: Active Clients -->
+                    <div class="impact-card">
+                        <div class="impact-card-icon">
+                            <svg viewBox="0 0 100 100" class="impact-icon-svg" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Star 1 (Center-Top, Large) -->
+                                <path d="M 42 17 L 45 24 L 52 25 L 46 31 L 48 39 L 42 33 L 36 39 L 38 31 L 32 25 L 39 24 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                                <!-- Star 2 (Left, Medium-Large) -->
+                                <path d="M 23 35 L 25 41 L 31 41 L 26 46 L 28 52 L 23 48 L 18 52 L 20 46 L 15 41 L 21 41 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                                <!-- Star 3 (Top-Left, Small) -->
+                                <path d="M 25 14 L 26 18 L 31 18 L 27 21 L 29 26 L 25 23 L 21 26 L 23 21 L 19 18 L 24 18 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                                <!-- Star 4 (Top-Right, Medium) -->
+                                <path d="M 65 9 L 67 15 L 73 15 L 68 19 L 70 25 L 65 21 L 60 25 L 62 19 L 57 15 L 63 15 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                                <!-- Star 5 (Center-Right, Small) -->
+                                <path d="M 58 33 L 59.5 36.5 L 63 36.5 L 60 39 L 61 43 L 58 41 L 55 43 L 56 39 L 53 36.5 L 56.5 36.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                                
+                                <!-- Double line arrow: 2 parallel paths + arrowhead triangle -->
+                                <path d="M 13 78 L 40 48 L 51 59 L 72 35" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M 17 82 L 44 53 L 55 64 L 76 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M 86 22 L 81 44 L 67 30 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="impact-card-content">
+                            <h3 class="impact-card-title"><span class="metric-number" data-target="3">0</span> Active Clients</h3>
+                            <p class="impact-card-sub">Supporting UK SMEs</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 2: Structured Advisory Approach -->
+                    <div class="impact-card">
+                        <div class="impact-card-icon">
+                            <svg viewBox="0 0 100 100" class="impact-icon-svg" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Target concentric circles on the top-right, centered at (64, 38) -->
+                                <circle cx="64" cy="38" r="22" fill="none" stroke="currentColor" stroke-width="1.8" />
+                                <circle cx="64" cy="38" r="14" fill="none" stroke="currentColor" stroke-width="1.5" />
+                                <circle cx="64" cy="38" r="6" fill="none" stroke="currentColor" stroke-width="1.5" />
+                                <circle cx="64" cy="38" r="1.5" fill="currentColor" />
+                                
+                                <!-- Tick marks on Target -->
+                                <line x1="64" y1="16" x2="64" y2="10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <line x1="86" y1="38" x2="92" y2="38" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                
+                                <!-- Arrow hitting bullseye: from bottom-left (44, 58) to top-right (72, 30) -->
+                                <line x1="44" y1="58" x2="72" y2="30" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                                <!-- Arrow head -->
+                                <path d="M 62 30 L 72 30 L 72 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                                <!-- Arrow tail feathers -->
+                                <line x1="44" y1="58" x2="39" y2="58" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <line x1="44" y1="58" x2="44" y2="63" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <line x1="48" y1="54" x2="43" y2="54" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <line x1="48" y1="54" x2="48" y2="59" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                
+                                <!-- Gear 1 (Top-Left): Center (32, 28) -->
+                                <circle cx="32" cy="28" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                                <!-- Gear 1 Teeth -->
+                                <path d="M 32 18 L 32 20.5 M 32 35.5 L 32 38 M 22 28 L 24.5 28 M 39.5 28 L 42 28 M 25 21 L 26.8 22.8 M 37.2 33.2 L 39 35 M 25 35 L 26.8 33.2 M 37.2 22.8 L 39 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                
+                                <!-- Gear 2 (Bottom-Left): Center (28, 62) -->
+                                <circle cx="28" cy="62" r="11" fill="none" stroke="currentColor" stroke-width="2" />
+                                <!-- Gear 2 Teeth -->
+                                <path d="M 28 48 L 28 51 M 28 73 L 28 76 M 14 62 L 17 62 M 39 62 L 42 62 M 18 52 L 20 54 M 36 70 L 38 72 M 18 72 L 20 70 M 36 52 L 38 54" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                
+                                <!-- Gear 3 (Bottom-Right): Center (68, 68) -->
+                                <circle cx="68" cy="68" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+                                <!-- Gear 3 Teeth -->
+                                <path d="M 68 59 L 68 61.5 M 68 74.5 L 68 77 M 59 68 L 61.5 68 M 74.5 68 L 77 68 M 61.5 61.5 L 63.5 63.5 M 72.5 72.5 L 74.5 74.5 M 61.5 74.5 L 63.5 72.5 M 72.5 61.5 L 74.5 63.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                
+                                <!-- Dotted Arcs on the left -->
+                                <path d="M 14 24 A 26 26 0 0 0 14 66" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round" />
+                                <path d="M 43 78 A 12 12 0 0 0 52 78" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="impact-card-content">
+                            <h3 class="impact-card-title">Structured Advisory Approach</h3>
+                            <p class="impact-card-sub">Clear, Measurable Strategy</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 3: Ongoing Business Partnerships -->
+                    <div class="impact-card">
+                        <div class="impact-card-icon">
+                            <svg viewBox="0 0 100 100" class="impact-icon-svg" xmlns="http://www.w3.org/2000/svg">
+                                <g transform="rotate(-22 50 50)">
+                                    <!-- Thick Heart/Infinity Outer Loop -->
+                                    <path d="M 28 42 C 22 25 36 10 50 30 C 64 10 78 25 72 42 C 80 62 68 88 50 88 C 32 88 20 62 28 42 Z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+                                    
+                                    <!-- Left Cuff/Sleeve -->
+                                    <path d="M 12 28 L 27 38 L 21 48 L 6 38 Z" fill="currentColor" />
+                                    
+                                    <!-- Right Cuff/Sleeve -->
+                                    <path d="M 88 28 L 73 38 L 79 48 L 94 38 Z" fill="currentColor" />
+                                    
+                                    <!-- Left Hand & Arm Body -->
+                                    <path d="M 15 44 L 23 44 L 38 41 C 44 41 46 45 42 48 L 30 52 L 23 52 L 15 52 Z" fill="currentColor" />
+                                    
+                                    <!-- Right Hand & Arm Body -->
+                                    <path d="M 85 44 L 77 44 L 62 41 C 56 41 54 45 58 48 L 70 52 L 77 52 L 85 52 Z" fill="currentColor" />
+                                    
+                                    <!-- Clasping Fingers (Right hand wrapping left hand) -->
+                                    <path d="M 45 45 C 47 45 50 47 50 49 C 50 51 47 51 45 51 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 43 48 C 45 48 48 50 48 52 C 48 54 45 54 43 54 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 41 51 C 43 51 46 53 46 55 C 46 57 43 57 41 57 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 39 54 C 41 54 44 56 44 58 C 44 60 41 60 39 60 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    
+                                    <!-- Clasping Fingers (Left hand wrapping right hand) -->
+                                    <path d="M 55 45 C 53 45 50 47 50 49 C 50 51 53 51 55 51 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 57 48 C 55 48 52 50 52 52 C 52 54 55 54 57 54 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 59 51 C 57 51 54 53 54 55 C 54 57 57 57 59 57 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                    <path d="M 61 54 C 59 54 56 56 56 58 C 56 60 59 60 61 60 Z" fill="currentColor" stroke="#ffffff" stroke-width="1.5" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="impact-card-content">
+                            <h3 class="impact-card-title">Ongoing Business Partnerships</h3>
+                            <p class="impact-card-sub">Focused, Long-Term Engagement</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom Divider line & Sparkle icon -->
+                <div class="impact-bottom-divider scroll-reveal">
+                    <svg viewBox="0 0 24 24" class="impact-sparkle-icon" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 12 2 C 12 2 12 10 2 12 C 12 12 12 14 12 22 C 12 22 12 14 22 12 C 12 12 12 10 12 2 Z" fill="#e4e4e7" stroke="#e4e4e7" stroke-width="0.5" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="why-choose-us-section">
+            <div class="container">
+                <!-- Header Block -->
+                <h2 class="why-main-title scroll-reveal">Why Choose Us?</h2>
+                
+                <!-- 2x2 Grid Layout -->
+                <div class="why-grid scroll-reveal">
+                    <!-- Card 1 -->
+                    <div class="why-card">
+                        <div class="why-card-num">1</div>
+                        <h3 class="why-card-title">Practical Business-Focused Consulting</h3>
+                        <p class="why-card-desc">At Crexa we provide structured advisory services tailored to UK SMEs. Our focus is on improving operations, strengthening revenue models, and delivering measurable commercial outcomes — not theoretical reports.</p>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="why-card">
+                        <div class="why-card-num">2</div>
+                        <h3 class="why-card-title">Clear, Data-Driven Strategy</h3>
+                        <p class="why-card-desc">Our approach combines business analysis, marketing performance insights, and practical technology implementation to support informed decision-making and sustainable growth.</p>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="why-card">
+                        <div class="why-card-num">3</div>
+                        <h3 class="why-card-title">Hands-On, End-to-End Execution</h3>
+                        <p class="why-card-desc">We provide practical, end-to-end support across consulting, marketing, and IT implementation. From strategy development to campaign execution and digital system setup, we work closely with businesses to ensure plans are delivered effectively and produce measurable results.</p>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="why-card">
+                        <div class="why-card-num">4</div>
+                        <h3 class="why-card-title">Focused SME Advisory Practice</h3>
+                        <p class="why-card-desc">As a UK-based consulting firm, we work closely with small and medium-sized businesses, providing dedicated attention, structured processes, and long-term partnership support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="testimonials-header scroll-reveal">
+                    <h2 class="testimonials-main-title">Clients Share Their Stories</h2>
+                </div>
+
+                <div class="testimonials-carousel-wrapper scroll-reveal">
+                    <button class="carousel-control-btn prev-btn" aria-label="Previous testimonial">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="19" y1="12" x2="5" y2="12"></line>
+                            <polyline points="12 19 5 12 12 5"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="testimonials-carousel">
+                        <!-- Card 1 (Cream) -->
+                        <div class="testimonial-card card-cream" data-index="0">
+                            <h3 class="testimonial-author">M Deswal</h3>
+                            <p class="testimonial-role">Director KD clean & Shine</p>
+                            <div class="testimonial-quote-box">
+                                <span class="testimonial-quote-mark icon-cream">“</span>
+                                <p class="testimonial-quote-text">
+                                    "Working Crexa Consulting has been a game-changer for our business. Their expertise and attention to detail have helped us streamline our financial processes and achieve significant cost savings."
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 2 (Blue) -->
+                        <div class="testimonial-card card-blue" data-index="1">
+                            <h3 class="testimonial-author">J Vik</h3>
+                            <p class="testimonial-role">Director J D legacy limited</p>
+                            <div class="testimonial-quote-box">
+                                <span class="testimonial-quote-mark icon-blue">“</span>
+                                <p class="testimonial-quote-text">
+                                    "I highly recommend Crexa for their professionalism and dedication to business growth. Their team goes above and beyond to support pubs and UK SMEs, ensuring operations, marketing, and digital systems are handled efficiently and strategically"
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Card 3 (Pink) -->
+                        <div class="testimonial-card card-pink" data-index="2">
+                            <h3 class="testimonial-author">N Amritjot</h3>
+                            <p class="testimonial-role">Director No.25 Bar & Eatery Ltd</p>
+                            <div class="testimonial-quote-box">
+                                <span class="testimonial-quote-mark icon-pink">“</span>
+                                <p class="testimonial-quote-text">
+                                    "Crexa helped our fine dining restaurant refine operations, strengthen marketing strategy, and implement smarter digital systems to support long-term sustainable growth and a premium guest experience."
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-btn next-btn" aria-label="Next testimonial">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scrolling Divider Image Section -->
+        <div class="scroll-divider-image"></div>
+        <!-- Recommendation Section -->
+        <section id="recommendations" class="recommendations-section">
+            <div class="container">
+                <div class="recommendations-header scroll-reveal">
+                    <h2 class="recommendations-main-title">Recommended by</h2>
+                </div>
+                
+                <div class="recommendations-grid scroll-reveal">
+                    <!-- Card 1: KD Clean & Shine (Image 2) -->
+                    <div class="recommendation-card">
+                        <svg viewBox="40 -6 120 122" class="rec-logo-svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <!-- Curve Paths close to outer edges -->
+                            <path id="curve-top" d="M 52,55 A 48,48 0 0,1 148,55" fill="none" />
+                            <path id="curve-bottom" d="M 52,55 A 48,48 0 0,0 148,55" fill="none" />
+                            <text fill="#ffffff" font-size="8.5" font-family="'Outfit', sans-serif" font-weight="800" letter-spacing="1.5" text-anchor="middle">
+                                <textPath href="#curve-top" xlink:href="#curve-top" startOffset="50%" text-anchor="middle">A CLEAN HOUSE IS</textPath>
+                            </text>
+                            <text fill="#ffffff" font-size="8.5" font-family="'Outfit', sans-serif" font-weight="800" letter-spacing="1.5" text-anchor="middle">
+                                <textPath href="#curve-bottom" xlink:href="#curve-bottom" startOffset="50%" text-anchor="middle">HAPPY ONE</textPath>
+                            </text>
+                            <!-- Logo Name Stack -->
+                            <text x="100" y="32" fill="#ffffff" font-size="12" font-family="'Outfit', sans-serif" font-weight="900" letter-spacing="1.5" text-anchor="middle">K·D</text>
+                            <text x="100" y="52" fill="#ffffff" font-size="24" font-family="'Playball', cursive" font-weight="bold" text-anchor="middle">Clean</text>
+                            <text x="100" y="64" fill="#ffffff" font-size="6.5" font-family="'Outfit', sans-serif" font-weight="900" letter-spacing="1.2" text-anchor="middle">AND</text>
+                            <text x="100" y="86" fill="#ffffff" font-size="24" font-family="'Playball', cursive" font-weight="bold" text-anchor="middle">Shine</text>
+                            <!-- 8-pointed Starbursts on Left and Right -->
+                            <g fill="#ffffff">
+                                <!-- Left Starburst -->
+                                <g transform="translate(52,55)">
+                                    <path d="M 0,-8 L 2,-2 L 8,0 L 2,2 L 0,8 L -2,2 L -8,0 L -2,-2 Z" />
+                                    <path d="M 0,-8 L 2,-2 L 8,0 L 2,2 L 0,8 L -2,2 L -8,0 L -2,-2 Z" transform="rotate(45)" />
+                                </g>
+                                <!-- Right Starburst -->
+                                <g transform="translate(148,55)">
+                                    <path d="M 0,-8 L 2,-2 L 8,0 L 2,2 L 0,8 L -2,2 L -8,0 L -2,-2 Z" />
+                                    <path d="M 0,-8 L 2,-2 L 8,0 L 2,2 L 0,8 L -2,2 L -8,0 L -2,-2 Z" transform="rotate(45)" />
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    
+                    <!-- Card 2: No. 25 (Image 3) -->
+                    <div class="recommendation-card">
+                        <svg viewBox="60 10 80 90" class="rec-logo-svg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Circles centered at (100, 55) -->
+                            <circle cx="100" cy="55" r="38" stroke="#ffffff" stroke-width="2.5" fill="none" />
+                            <circle cx="100" cy="55" r="34" stroke="#ffffff" stroke-width="1.2" fill="none" />
+                            <!-- Monogram Text using Times New Roman Italic -->
+                            <text x="90" y="52" fill="#ffffff" font-size="52" font-family="'Times New Roman', Times, 'Georgia', serif" font-style="italic" font-weight="bold" text-anchor="middle">2</text>
+                            <text x="110" y="82" fill="#ffffff" font-size="52" font-family="'Times New Roman', Times, 'Georgia', serif" font-style="italic" font-weight="bold" text-anchor="middle">5</text>
+                            <text x="78" y="76" fill="#ffffff" font-size="9" font-family="'Times New Roman', Times, 'Georgia', serif" text-anchor="middle">NO.</text>
+                        </svg>
+                    </div>
+                    
+                    <!-- Card 3: JD LEGACY LTD (Image 4) -->
+                    <div class="recommendation-card">
+                        <svg viewBox="60 0 80 110" class="rec-logo-svg" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Top Double Arcs -->
+                            <path d="M 70,30 A 42,42 0 0,1 130,30" stroke="#ffffff" stroke-width="1.2" fill="none" stroke-linecap="round" />
+                            <path d="M 66,26 A 48,48 0 0,1 134,26" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" />
+                            <!-- Bottom Double Arcs -->
+                            <path d="M 70,80 A 42,42 0 0,0 130,80" stroke="#ffffff" stroke-width="1.2" fill="none" stroke-linecap="round" />
+                            <path d="M 66,84 A 48,48 0 0,0 134,84" stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" />
+                            <!-- Text -->
+                            <text x="100" y="52" fill="#ffffff" font-size="24" font-family="Georgia, serif" font-weight="bold" letter-spacing="1" text-anchor="middle">JD</text>
+                                    <text x="100" y="66" fill="#ffffff" font-size="6.5" font-family="'Outfit', sans-serif" font-weight="700" letter-spacing="1.8" text-anchor="middle">— LEGACY LTD —</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Careers Section -->
+        <section id="careers" class="careers-section">
+            <div class="container">
+                <h2 class="careers-main-title scroll-reveal">Careers</h2>
+                
+                <div class="careers-grid">
+                    <!-- Card 1: Business Development & Growth Executive -->
+                    <div class="career-card">
+                        <div class="career-card-img-holder">
+                            <img src="career-dev-team.png" alt="Business Development & Growth Executive" class="career-card-img">
+                        </div>
+                        <div class="career-card-content">
+                            <h3 class="career-card-title">Business Development & Growth Executive</h3>
+                            <p class="career-card-desc">
+                                Drive Crexa's expansion by identifying new opportunities, building strong client relationships, and converting prospects into long-term partners. This role focuses on structured outreach, strategic partnerships, and consistent pipeline growth to generate measurable revenue impact.
+                            </p>
+                            <a href="apply.html?role=dev-executive" class="btn-career-apply">Apply Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Junior Business Development Manager -->
+                    <div class="career-card">
+                        <div class="career-card-img-holder">
+                            <img src="career-sales-manager.png" alt="Junior Business Development Manager" class="career-card-img">
+                        </div>
+                        <div class="career-card-content">
+                            <h3 class="career-card-title">Junior Business Development Manager</h3>
+                            <p class="career-card-desc">
+                                Support the growth team by researching target markets, engaging potential clients, and maintaining an organised sales pipeline. This role helps convert outreach into qualified meetings while developing strong commercial and negotiation skills in a fast-paced consulting environment.
+                            </p>
+                            <a href="apply.html?role=sales-manager" class="btn-career-apply">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-header scroll-reveal">
+                    <h2 class="contact-main-title">Let's Get In Touch</h2>
+                </div>
+                
+                <!-- Contact Details Grid (3 columns) -->
+                <div class="contact-grid scroll-reveal">
+                    <!-- Column 1: Phone -->
+                    <div class="contact-col">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24" class="contact-icon-svg" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-col-info">
+                            <a href="tel:+447825393878">+44 7825 393878</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 2: Email -->
+                    <div class="contact-col">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24" class="contact-icon-svg" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-col-info">
+                            <a href="mailto:info@crexa.co.uk">info@crexa.co.uk</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Column 3: Address -->
+                    <div class="contact-col">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24" class="contact-icon-svg" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-col-info">
+                            <p>Apex House Calthorpe Road, Crexa ltd</p>
+                            <p>Edgbaston Birmingham, England, B15 1TR</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <hr class="contact-divider scroll-reveal">
+                
+                <!-- Form Section -->
+                <div class="contact-form-wrapper scroll-reveal">
+                    <h3 class="contact-form-title">Or fill out the form below</h3>
+                    
+                    <form class="contact-form-new" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group-new">
+                                <label for="first-name">First Name</label>
+                                <input type="text" id="first-name" name="first-name" required placeholder="Enter your first name...">
+                            </div>
+                            <div class="form-group-new">
+                                <label for="last-name">Last Name</label>
+                                <input type="text" id="last-name" name="last-name" required placeholder="Enter your last name...">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group-new full-width">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address...">
+                        </div>
+                        
+                        <div class="form-group-new full-width">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Enter your message here..."></textarea>
+                        </div>
+                        
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn-contact-submit">
+                                Send
+                                <svg class="submit-arrow" viewBox="0 0 24 24" width="16" height="16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <svg class="logo-svg" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logo-top-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#ffffff" />
+                                    <stop offset="100%" stop-color="#a1a1aa" />
+                                </linearGradient>
+                                <linearGradient id="logo-bottom-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#52525b" />
+                                    <stop offset="100%" stop-color="#e4e4e7" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Top Half -->
+                            <path d="M 14 3 L 3 12 L 8 12 L 19 3 Z" fill="url(#logo-top-footer)" />
+                            <!-- Bottom Half -->
+                            <path d="M 8 12 L 3 12 L 14 21 L 19 21 Z" fill="url(#logo-bottom-footer)" />
+                        </svg>
+                        CREXA
+                    </a>
+                </div>
+                <div class="footer-links-group">
+                    <div class="footer-links-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#impact">Our Impact</a></li>
+                            <li><a href="#careers">Careers</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Management</a></li>
+                            <li><a href="#services">Growth Marketing</a></li>
+                            <li><a href="#services">IT & Cloud Systems</a></li>
+                            <li><a href="#services">Risk Advisory</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Crexa. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
